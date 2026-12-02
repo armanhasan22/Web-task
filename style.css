@@ -1,0 +1,157 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: linear-gradient(135deg, #101c36, #263e63);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+}
+
+
+.profile-card {
+    width: 370px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+
+    text-align: center;
+
+    border: 2px solid #56c5e8;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #087ca7, #142d50);
+
+    height: 130px;
+    padding: 20px;
+
+    color: white;
+}
+
+.header h2 {
+    margin-top: 10px;
+    letter-spacing: 2px;
+    font-size: 24px;
+}
+
+.header p {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+    border: 5px solid white;
+
+    object-fit: cover;
+
+    margin-top: -60px;
+    background: #ddd;
+}
+
+
+.content {
+    padding: 15px 25px 25px;
+}
+
+.content h1 {
+    color: #142d50;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+
+.role {
+    color: #087ca7;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+.intro {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+
+.section {
+    background: #f0f5fa;
+
+    border-left: 4px solid #087ca7;
+    border-radius: 8px;
+
+    padding: 12px;
+    margin: 12px 0;
+
+    text-align: left;
+}
+
+.section h3 {
+    color: #142d50;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.section p {
+    color: #555;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+.contact {
+    background: #142d50;
+    color: white;
+
+    padding: 18px;
+
+    font-size: 13px;
+    line-height: 2;
+}
+
+.contact h3 {
+    color: #56c5e8;
+    margin-bottom: 8px;
+}
+
+
+.footer {
+    background: #087ca7;
+    color: white;
+
+    padding: 12px;
+
+    font-size: 12px;
+}
+
+
+@media (max-width: 420px) {
+    body {
+        padding: 15px;
+    }
+
+    .profile-card {
+        width: 100%;
+    }
+}
